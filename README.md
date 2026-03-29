@@ -259,7 +259,7 @@ You can test the API using:
 
 ## 👨‍💻 Author
 
-Your Name
+Uchit
 
 ---
 
